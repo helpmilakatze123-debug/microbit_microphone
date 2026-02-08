@@ -1,0 +1,19 @@
+{
+    "name": "bluetooth-mic",
+    "description": "Micro:bit V2 Bluetooth Microphone Extension",
+    "license": "MIT",
+    "targetVersions": {
+        "branch": "v2",
+        "tag": "v2.0.57"
+    },
+    "dependencies": {
+        "core": "*",
+        "record": "*"
+    },
+    "files": [
+        "btMic.ts",
+        "shims.d.ts"
+    ],
+    "testFiles": [],
+    "public": true
+}
